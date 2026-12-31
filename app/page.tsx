@@ -123,7 +123,7 @@ const projects = [
     url: "https://poe.ma",
     domain: "poe.ma",
     description:
-      "Value investment partnership. 339% cumulative returns from Jan 2017 to Jun 2026, outperforming the Brazilian stock index by 1.8x.",
+      "Value investment partnership. 436% cumulative returns from Jan 2017 to Dec 2026, outperforming the Brazilian stock index by 2.4x.",
     image: "/images/poema.png",
     tech: ["HTML", "CSS", "JavaScript", "Python"],
   },
